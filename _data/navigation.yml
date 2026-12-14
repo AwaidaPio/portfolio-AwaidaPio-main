@@ -1,0 +1,20 @@
+- name: Accueil
+  link: /
+
+- name: À propos
+  link: /about/
+
+- name: Formation
+  link: /parcours/
+
+- name: Expériences
+  link: /experiences/
+
+- name: Projets
+  link: /realisations/
+
+- name: Compétences
+  link: /competences/
+
+- name: Contact
+  link: /contact/

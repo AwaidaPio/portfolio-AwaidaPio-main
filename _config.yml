@@ -1,0 +1,35 @@
+lang: fr
+title: Pio Antoine Awaida
+description: Portfolio professionnel de Pio Antoine Awaida, étudiant ingénieur à UniLaSalle Amiens.
+theme: bulma-clean-theme
+
+url: ""
+baseurl: ""
+
+force_theme: light
+permalink: pretty
+theme_color: '#ef2e31'
+fixed_navbar: top
+show_logo: true
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+plugins:
+  - jekyll-remote-include
+
+exclude:
+  - node_modules/
+  - vendor/
+  - .bundle/
+  - .jekyll-cache/
+  - .devcontainer/
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+
+sass:
+  style: compressed
