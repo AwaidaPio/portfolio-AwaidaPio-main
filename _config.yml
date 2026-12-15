@@ -4,7 +4,7 @@ description: Portfolio professionnel de Pio Antoine Awaida, étudiant ingénieur
 theme: bulma-clean-theme
 
 url: "https://portofolios-amiens.github.io"
-baseurl: "/portfolio-AwaidaPio"
+baseurl: "/portfolio-AwaidaPio-main"
 
 force_theme: light
 permalink: pretty
