@@ -3,8 +3,8 @@ title: Pio Antoine Awaida
 description: Portfolio professionnel de Pio Antoine Awaida, étudiant ingénieur à UniLaSalle Amiens.
 theme: bulma-clean-theme
 
-url: ""
-baseurl: ""
+url: "https://portofolios-amiens.github.io"
+baseurl: "/portfolio-AwaidaPio"
 
 force_theme: light
 permalink: pretty
